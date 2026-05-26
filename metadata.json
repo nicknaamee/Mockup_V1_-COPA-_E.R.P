@@ -1,0 +1,6 @@
+{
+  "name": "Copa ERP",
+  "description": "Plataforma inteligente de gestión de recursos empresariales, control de turnos, remuneraciones y repositorio digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
